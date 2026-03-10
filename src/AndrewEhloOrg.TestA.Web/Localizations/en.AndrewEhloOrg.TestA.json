@@ -1,0 +1,24 @@
+{
+  "TestA": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-a:access": "Open TestA menu",
+    "test-a:create": "Create TestA related data",
+    "test-a:read": "View TestA related data",
+    "test-a:update": "Update TestA related data",
+    "test-a:delete": "Delete TestA related data"
+  },
+  "settings": {
+    "TestA": {
+      "Enabled": {
+        "title": "TestA Enabled",
+        "description": "TestA Enabled setting"
+      }
+    }
+  }
+}
